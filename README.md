@@ -1,13 +1,10 @@
-# $\color{#7a1206}\textsf{"As You Wish, My Queen!"}$
-<img width="1585" height="352" alt="image" src="https://github.com/user-attachments/assets/0d1ccdff-cf4f-44d3-8c0c-e20c18db3532" />
-<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/806dc921-57e0-4031-822e-4f770f46445a" />
+# $\color{#8888CC}\textsf{Yuki/OWN}$ and $\color{#BB6688}\textsf{K}$
 
-$\color{#7a1206}\textsf{RIDDLE}$
+<img width="2048" height="233" alt="image" src="https://github.com/user-attachments/assets/16270cfd-bb8e-4a6b-9bf6-2c049f9f87e7" />
 
-$\color{#7a1206}\textsf{HE/HIM}$
+$\color{#8888CC}\textsf{Hello, this is an account for us both.}$
+$\color{#8888CC}\textsf{We're both mentally unwell, please IAYOR and IWCUF. Just don't be a dick, and it'll be fine.}$
 
-$\color{#7a1206}\textsf{Go to the main account's neocities for more info about us in general!}$
-
-$\color{#7a1206}\textsf{Cudcomf, c+h is encouraged and appreciated!}$
-
-$\color{#7a1206}\textsf{I tend to avoid people without C+H in their name unless we're friends.}$
+$\color{#8888CC}\textsf{We block/hide freely, but typically only do it if you break our DNI, which isn't most people. We just ask you be kind.}$
+$\color{#8888CC}\textsf{We're also uncomfortable with NSFW topics, even though we're bodily 20. So people we tend to block are related to that.}$
+$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends.}$
