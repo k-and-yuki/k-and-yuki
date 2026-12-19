@@ -5,8 +5,10 @@
 $\color{#8888CC}\textsf{Hello, this is an account for us both.}$
 $\color{#8888CC}\textsf{We're both mentally unwell, please IAYOR and IWCUF. Just don't be a dick, and it'll be fine.}$
 
-$\color{#8888CC}\textsf{We block/hide freely, but typically only do it if you break our DNI, which isn't most people. We just ask you be kind.}$
-$\color{#8888CC}\textsf{We're also uncomfortable with NSFW topics, even though we're bodily 20. So people we tend to block are related to that.}$
-$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends.}$
+$\color{#8888CC}\textsf{We don't tend to block people unless they're at the pro-tree or make us uncomfortable.}$
+
+$\color{#8888CC}\textsf{We openly accept C+H. It's encouraged.}$
+
+$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends. We'll tell you to stop, and if you continue, then you get blocked.}$
 
 <img width="1000" height="571" alt="image" src="https://github.com/user-attachments/assets/7eec3d45-eaa7-4534-97cb-7e850860398d" />
