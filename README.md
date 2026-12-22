@@ -4,11 +4,11 @@
 
 $\color{#8888CC}\textsf{Hello, this is an account for us both. We're bodily 20.}$
 
-$\color{#8888CC}\textsf{We're both mentally unwell despite on medication for depression + anxiety.}$
- $\color{#8888CC}\textsf{We also have AUDHD and we suspect a dissociative disorder. Just don't be a terrible person, and we're chill.}$
+$\color{#884499}\textsf{We're both mentally unwell despite on medication for depression + anxiety.}$
+ $\color{#884499}\textsf{We also have AUDHD and we suspect a dissociative disorder. Just don't be a terrible person, and we're chill.}$
 
-$\color{#8888CC}\textsf{We openly accept C+H. It's encouraged.}$
+$\color{#884499}\textsf{We openly accept C+H. It's encouraged.}$
 
-$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends, and you're 18+. We'll tell you to stop, and if you continue, then you get blocked.}$
+$\color{#884499}\textsf{We don't typically have chat open, so sorry about late responses.}$
 
 <img width="1000" height="571" alt="image" src="https://github.com/user-attachments/assets/7eec3d45-eaa7-4534-97cb-7e850860398d" />
