@@ -9,6 +9,6 @@ $\color{#8888CC}\textsf{We're both mentally unwell despite on medication for dep
 
 $\color{#8888CC}\textsf{We openly accept C+H. It's encouraged.}$
 
-$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends. We'll tell you to stop, and if you continue, then you get blocked.}$
+$\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends, and you're 18+. We'll tell you to stop, and if you continue, then you get blocked.}$
 
 <img width="1000" height="571" alt="image" src="https://github.com/user-attachments/assets/7eec3d45-eaa7-4534-97cb-7e850860398d" />
