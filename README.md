@@ -7,8 +7,6 @@ $\color{#8888CC}\textsf{Hello, this is an account for us both. We're bodily 20.}
 $\color{#8888CC}\textsf{We're both mentally unwell despite on medication for depression + anxiety.}$
  $\color{#8888CC}\textsf{We also have AUDHD and we suspect a dissociative disorder. Just don't be a terrible person, and we're chill.}$
 
-$\color{#8888CC}\textsf{We don't tend to block people unless they're at the pro-tree or make us uncomfortable.}$
-
 $\color{#8888CC}\textsf{We openly accept C+H. It's encouraged.}$
 
 $\color{#8888CC}\textsf{Please only make NSFW jokes around us if we're friends. We'll tell you to stop, and if you continue, then you get blocked.}$
